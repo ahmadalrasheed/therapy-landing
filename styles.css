@@ -144,6 +144,23 @@ html {
     .mobile-padding {
         padding: 1rem;
     }
+    
+    /* Mobile-specific hero adjustments */
+    .hero-section {
+        min-height: 60vh;
+    }
+    
+    /* Mobile modal adjustments */
+    .modal-mobile {
+        margin: 1rem;
+        max-height: 95vh;
+    }
+    
+    /* Mobile button adjustments */
+    .btn-mobile {
+        padding: 0.75rem 1rem;
+        font-size: 0.875rem;
+    }
 }
 
 /* Custom tablet optimizations */
@@ -152,6 +169,11 @@ html {
         font-size: 16px;
         line-height: 1.6;
     }
+    
+    /* Tablet-specific adjustments */
+    .hero-section {
+        min-height: 65vh;
+    }
 }
 
 /* Custom desktop optimizations */
@@ -159,6 +181,11 @@ html {
     .desktop-optimized {
         font-size: 18px;
         line-height: 1.7;
+    }
+    
+    /* Keep desktop design exactly as is */
+    .hero-section {
+        min-height: 70vh;
     }
 }
 
@@ -227,5 +254,59 @@ html {
 @media (min-width: 1024px) {
     .container-responsive {
         padding: 0 4rem;
+    }
+}
+
+/* Additional responsive adjustments for better mobile experience */
+@media (max-width: 480px) {
+    /* Extra small screens */
+    .hero-title {
+        font-size: 1.25rem;
+        line-height: 1.4;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.875rem;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .stat-text {
+        font-size: 0.75rem;
+    }
+    
+    .test-card-title {
+        font-size: 0.875rem;
+    }
+}
+
+/* Landscape mobile adjustments */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero-section {
+        min-height: 80vh;
+    }
+    
+    .modal {
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .hover\:scale-105:hover {
+        transform: none;
+    }
+    
+    .hover\:bg-primaryColor:hover {
+        background-color: inherit;
+    }
+    
+    /* Make buttons larger for touch */
+    button {
+        min-height: 44px;
+        min-width: 44px;
     }
 }
